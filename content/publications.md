@@ -55,6 +55,10 @@ project: https://github.com/CryhanFang/CLIP2Video
 :::
 
 
+- `AAAI 2027` AGDiff: Action-Enriched Dual-Granularity Diffusion for Text-to-Motion Generation, Xinghong Mu, Hongbo Sun, Junjie Feng, Peiguang Jing, **Han Fang** and Jinglin Xu.
+- `AAAI 2027` DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering, Wenxuan Zhao, Xin Wei, Zhiyu Lin, Rongkang Wang, Hongbo Sun, **Han Fang**, Jinglin Xu, Ye Yuan, Zhongjiang He and Hao Sun.
+- `arXiv preprint 2026` [RECAST: Training-Based Recursive Self-Improvement in VideoLLM](https://arxiv.org/abs/2611.40290), Weijie Zhu, Yuzhe Zhang, Siyi Guo, Anzhi Lv, Hanyu Fu, Tianyi Ding, Feiran Liu, Rongpeng Zhu, Xin Wei, Zhiyu Lin, Hongbo Sun, Ye Yuan, **Han Fang*** and Hao Sun*.
+- `arXiv preprint 2026` [VideoTED: Tree-Guided Evidence Distillation for Open-Vocabulary Action Recognition](https://arxiv.org/abs/2611.40371), Weijie Zhu, Hanyu Fu, Yuzhe Zhang, Zhaoyan Pan, Feiran Liu, Xin Wei, Hongbo Sun, Zhiyu Lin, Ye Yuan, Yi Pan, Tianyi Ding, Junxian Yang, Haocong He, **Han Fang*** and Hao Sun*.
 - `arXiv preprint 2026` [MeSD: Multi-Evidence Self-Distillation for VideoLLM](https://arxiv.org/abs/2610.06342), Weijie Zhu, **Han Fang**, Hanyu Fu, Yuzhe Zhang, Xin Wei, Zhaoyan Pan, Feiran Liu, Xunjie Jin, Hongbo Sun, Zhiyu Lin, Tianyi Gao, Tianyi Ding, Ye Yuan, Zhongjiang He, Hao Sun*, Zhiheng Wu*.
 
 - `NeurIPS 2026` GEAR-Align: Grounding-Evidence-Aware Gradient Routing for Multimodal Alignment, Yongkang Yu, Haobo Wang, Meng Chen, **Han Fang**, Xin Wei, Zhiyu Lin, Ye Yuan, Chiming Duan, Hao Sun*, Haiyang Zhang*.

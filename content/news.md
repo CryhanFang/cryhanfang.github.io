@@ -1,5 +1,6 @@
 # News
 
+- **2026.12** Two papers are accepted by AAAI 2027.
 - **2026.11** [Xing-VL2.0-Decision](https://mp.weixin.qq.com/s/NtGAIYoqYgvtIvvxpETHwQ) ranked 1st on the Decision Index Vision Leaderboard.
 - **2026.10** One paper is accepted by NeurIPS 2026.
 - **2026.07** Two papers are accepted by ACM MM 2026.
@@ -14,6 +15,6 @@
 - **2023.07** Two papers are accepted by ACM MM 2023.
 - **2023.04** Served as a key Contributor to the release of the ['Xinghe' Vision Model 2.0](https://mp.weixin.qq.com/s/g3oO3-0RWWN-n8nQzsF37g) at the China Telecom Cloud Ecosystem Conference 2023.
 - **2022.12** One paper is accepted by TMM 2022.
-- **2022.07** Joined China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd. as a research scientist, focusing on text-to-image models, video-language models and multimodal large language models.
+- **2022.07** Joined China Telecom Artificial Intelligence Technology (Beijing) Co., Ltd., focusing on text-to-image models, video-language models and multimodal large language models.
 - **2021.03–2021.09** Research internship at PCG, Tencent, Beijing.
 - **2020.12–2021.02** Research internship at MIG, SenseTime, Beijing.
