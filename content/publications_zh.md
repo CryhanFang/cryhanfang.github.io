@@ -49,6 +49,7 @@ paper: https://ieeexplore.ieee.org/abstract/document/9973385
 project: https://github.com/CryhanFang/CLIP2Video
 :::
 
+- `Neurocomputing 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.
 - `AAAI 2027` AGDiff: Action-Enriched Dual-Granularity Diffusion for Text-to-Motion Generation, Xinghong Mu, Hongbo Sun, Junjie Feng, Peiguang Jing, **Han Fang** and Jinglin Xu.
 - `AAAI 2027` DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering, Wenxuan Zhao, Xin Wei, Zhiyu Lin, Rongkang Wang, Hongbo Sun, **Han Fang**, Jinglin Xu, Ye Yuan, Zhongjiang He and Hao Sun.
 - `arXiv preprint 2026` [RECAST: Training-Based Recursive Self-Improvement in VideoLLM](https://arxiv.org/abs/2611.40290), Weijie Zhu, Yuzhe Zhang, Siyi Guo, Anzhi Lv, Hanyu Fu, Tianyi Ding, Feiran Liu, Rongpeng Zhu, Xin Wei, Zhiyu Lin, Hongbo Sun, Ye Yuan, **Han Fang*** and Hao Sun*.
@@ -57,7 +58,6 @@ project: https://github.com/CryhanFang/CLIP2Video
 - `NeurIPS 2026` GEAR-Align: Grounding-Evidence-Aware Gradient Routing for Multimodal Alignment, Yongkang Yu, Haobo Wang, Meng Chen, **Han Fang**, Xin Wei, Zhiyu Lin, Ye Yuan, Chiming Duan, Hao Sun*, Haiyang Zhang*.
 - `ACM MM 2026` [Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form Multimodal Grounding](https://arxiv.org/pdf/2607.24407), Tianyi Gao, **Han Fang**, Tianyi Ding, Hao Li, Xin Wei, Hongbo Sun, xiaodong dong, Ye Yuan, Jinglin Xu, Kongming Liang, Hao Sun* and Jingmin Xin*.
 - `ACM MM 2026` [GeoAnchor: Collaborative Reasoning via Latent Decomposition for 3D Spatial Understanding](https://arxiv.org/abs/2607.13454), Hao Li, **Han Fang**, Zixin Pan, Xin Wei, Hongbo Sun, Jinglin Xu, Zhiyu Lin, Ye Yuan, Zhongjiang He, Yu Yu* and Hao Sun*.
-- `arXiv preprint 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.
 - `arXiv preprint 2026` [Structure-Aware Prototype Guided Trusted Multi-View Classification](https://arxiv.org/pdf/2511.21021), Haojian Huang, Jiahao Shi, Zhe Liu, Harold Haodong Chen, **Han Fang**, Hao Sun* and Zhongjiang He*.
 - `AAAI 2026` [Adaptive Evidential Learning for Temporal-Semantic Robustness in Moment Retrieval](https://ojs.aaai.org/index.php/AAAI/article/download/37414/41376), Haojian Huang, Kaijing Ma, Jin Chen, Haodong Chen, Zhou Wu, Xianghao Zang, **Han Fang**, Chao Ban, Hao Sun*, Mulin Chen* and Zhongjiang He.
 - `ICDAR 2025` [SelectVision: Adaptive Vision Resolution Selection for Visual Document Understanding](https://link.springer.com/chapter/10.1007/978-3-032-04627-7_23), Zhongjiang He, An Zhao, Ye Yuan, **Han Fang**, Hao Sun, Kongming Liang and Zhanyu Ma*.
