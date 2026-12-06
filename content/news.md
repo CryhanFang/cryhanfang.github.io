@@ -1,5 +1,6 @@
 # News
 
+- **2026.12** [SSVP](https://arxiv.org/pdf/2601.09147) is accepted by Neurocomputing 2026.
 - **2026.12** Two papers are accepted by AAAI 2027.
 - **2026.11** [Xing-VL2.0-Decision](https://mp.weixin.qq.com/s/NtGAIYoqYgvtIvvxpETHwQ) ranked 1st on the Decision Index Vision Leaderboard.
 - **2026.10** One paper is accepted by NeurIPS 2026.

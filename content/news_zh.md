@@ -1,5 +1,6 @@
 # 最新动态
 
+- **2026.12** 论文 [SSVP](https://arxiv.org/pdf/2601.09147) 获 Neurocomputing 2026 录用。
 - **2026.12** 2 篇论文获 AAAI 2027 录用。
 - **2026.11** [Xing-VL2.0-Decision](https://mp.weixin.qq.com/s/NtGAIYoqYgvtIvvxpETHwQ) 在 Decision Index 视觉榜中排名第一。
 - **2026.10** 1 篇论文获 NeurIPS 2026 录用。
