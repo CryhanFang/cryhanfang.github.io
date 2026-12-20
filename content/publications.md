@@ -55,6 +55,8 @@ project: https://github.com/CryhanFang/CLIP2Video
 :::
 
 
+- `ICLR 2027` [ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions](https://openreview.net/forum?id=EEAWDYE7H9), Tianyi Gao, **Han Fang**, Xin Wei, Yaoyao Zhong, Zhaoyan Pan, Weijie Zhu, Hongbo Sun, Zhiyu Lin, Kaicheng Yang, Jinglin Xu, Ye Yuan, Hao Li, Hao Sun and Jingmin Xin.
+- `ICLR 2027` [Closing the Curation Loop: Semantic Compression and Learning-Guided Expansion for MLLMs Mid-Training](https://openreview.net/forum?id=7SLjO0NUzB), Junxian Yang, Zhiyu Lin, Xin Wei, **Han Fang**, Kaicheng Yang, Ruizhi Chen, Hongbo Sun, Jinglin Xu, Tianyi Ding, Ye Yuan, Zhongjiang He and Hao Sun.
 - `Neurocomputing 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.
 - `AAAI 2027` AGDiff: Action-Enriched Dual-Granularity Diffusion for Text-to-Motion Generation, Xinghong Mu, Hongbo Sun, Junjie Feng, Peiguang Jing, **Han Fang** and Jinglin Xu.
 - `AAAI 2027` DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering, Wenxuan Zhao, Xin Wei, Zhiyu Lin, Rongkang Wang, Hongbo Sun, **Han Fang**, Jinglin Xu, Ye Yuan, Zhongjiang He and Hao Sun.
@@ -71,7 +73,6 @@ project: https://github.com/CryhanFang/CLIP2Video
 - `ICDAR 2025` [SelectVision: Adaptive Vision Resolution Selection for Visual Document Understanding](https://link.springer.com/chapter/10.1007/978-3-032-04627-7_23), Zhongjiang He, An Zhao, Ye Yuan, **Han Fang**, Hao Sun, Kongming Liang and Zhanyu Ma*.
 - `TAFFC 2025` [DDL: Dynamic Direction Learning for Semi-Supervised Facial Expression Recognition](https://ieeexplore.ieee.org/abstract/document/10955730), Yaqi Li, Jing Jiang, Yuhang Zhang, **Han Fang**, Jiani Hu and Weihong Deng*.
 - `AAAI 2025` [Trusted Unified Feature-Neighborhood Dynamics for Multi-View Classification](https://ojs.aaai.org/index.php/AAAI/article/download/33914/36069), Haojian Huang, Chuanyu Qin, Zhe Liu, Kaijing Ma, Jin Chen, **Han Fang**, Chao Ban, Hao Sun* and Zhongjiang He*.
-- `arXiv preprint 2025`  [Bovila: Bootstrapping Video-Language Alignment via LLM-Based Self-Questioning and Answering](https://arxiv.org/html/2410.02768v1), Jin Chen, Kaijing Ma, Haojian Huang, Jiayu Shen, **Han Fang**, Xianghao Zang, Chao Ban, Zhongjiang He, Hao Sun* and Yanmei Kang*.
 - `ICASSP 2025` [FASTER: Face Attribute Sliders with Semantic Rewards](https://ieeexplore.ieee.org/abstract/document/10889494), Jingyan Chen, Lanxiang Zhou, **Han Fang**, Zerun Feng, Chao Ban, Yaqi Li, Hao Sun* and Jiani Hu*.
 - `ICASSP 2025` [ViCo: A Multitask Video-Enhanced and Cognition-Preserving Modality Alignment Training Framework](https://ieeexplore.ieee.org/abstract/document/10888636), Zhenda Yu, Jin Chen, Jiayu Shen, Lanxiang Zhou,  **Han Fang**,  Xianghao Zang, Chao Ban, Jingfen Chen, Zhongjiang He, Hao Sun, Zerui Li* and Yanmei Kang*.
 - `ACM MM 2024` [GOAL: Grounded Text-to-Image Synthesis with Joint Layout Alignment Tuning](https://dl.acm.org/doi/10.1145/3664647.3681284), Yaqi Li, **Han Fang**, Zerun Feng, Kaijing Ma, Chao Ban, Xianghao Zang, Lanxiang Zhou, Zhongjiang He, Jingyan Chen, Jiani Hu*， Hao Sun* and Huayu Zhang.

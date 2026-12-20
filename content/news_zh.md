@@ -1,5 +1,6 @@
 # 最新动态
 
+- **2026.12** 2 篇论文获 ICLR 2027 录用。
 - **2026.12** 1 篇论文获 Neurocomputing 2026 录用。
 - **2026.12** 2 篇论文获 AAAI 2027 录用。
 - **2026.11** [Xing-VL2.0-Decision](https://mp.weixin.qq.com/s/NtGAIYoqYgvtIvvxpETHwQ) 在 Decision Index 视觉榜中排名第一。
