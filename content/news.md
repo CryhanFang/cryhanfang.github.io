@@ -1,6 +1,6 @@
 # News
 
-- **2026.12** Our open-source macOS desktop assistant [Glide](https://github.com/AaronStone1683/Glide) is now available.
+- **2026.12** Our open-source macOS computer-use agent [Glide](https://github.com/AaronStone1683/Glide) is now available.
 - **2026.12** Two papers are accepted by ICLR 2027.
 - **2026.12** One paper is accepted by Neurocomputing 2026.
 - **2026.12** Two papers are accepted by AAAI 2027.

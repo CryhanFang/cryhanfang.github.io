@@ -7,6 +7,14 @@ The image path is relative to this repository.
 -->
 
 :::selected
+venue: Open Source
+title: Glide: Open-Source macOS Computer-Use Agent
+authors: A native macOS assistant with live voice interaction, visual computer control, and immediate interruption.
+image: assets/images/glide.png
+project: https://github.com/AaronStone1683/Glide
+:::
+
+:::selected
 venue: ACM MM 2026
 title: Mixture-of-Thought-Tokens: Unifying Perception and Reasoning for Free-form Multimodal Grounding
 authors: Tianyi Gao, **Han Fang**, Tianyi Ding, Hao Li, Xin Wei, Hongbo Sun, xiaodong dong, Ye Yuan, Jinglin Xu, Kongming Liang, Hao Sun* and Jingmin Xin*.
@@ -55,7 +63,6 @@ project: https://github.com/CryhanFang/CLIP2Video
 :::
 
 
-- `Open Source Project` **Glide** — a native macOS desktop assistant with live voice interaction, visual computer control, and immediate interruption. [Project](https://github.com/AaronStone1683/Glide).
 - `ICLR 2027` [ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions](https://openreview.net/forum?id=EEAWDYE7H9), Tianyi Gao, **Han Fang**, Xin Wei, Yaoyao Zhong, Zhaoyan Pan, Weijie Zhu, Hongbo Sun, Zhiyu Lin, Kaicheng Yang, Jinglin Xu, Ye Yuan, Hao Li, Hao Sun and Jingmin Xin.
 - `ICLR 2027` [Closing the Curation Loop: Semantic Compression and Learning-Guided Expansion for MLLMs Mid-Training](https://openreview.net/forum?id=7SLjO0NUzB), Junxian Yang, Zhiyu Lin, Xin Wei, **Han Fang**, Kaicheng Yang, Ruizhi Chen, Hongbo Sun, Jinglin Xu, Tianyi Ding, Ye Yuan, Zhongjiang He and Hao Sun.
 - `Neurocomputing 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.
