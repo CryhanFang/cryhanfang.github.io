@@ -49,6 +49,7 @@ paper: https://ieeexplore.ieee.org/abstract/document/9973385
 project: https://github.com/CryhanFang/CLIP2Video
 :::
 
+- `开源项目` **Glide** — 原生 macOS 桌面智能助手，支持连续语音交互、视觉操作和随时中断。[Project](https://github.com/AaronStone1683/Glide)。
 - `ICLR 2027` [ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions](https://openreview.net/forum?id=EEAWDYE7H9), Tianyi Gao, **Han Fang**, Xin Wei, Yaoyao Zhong, Zhaoyan Pan, Weijie Zhu, Hongbo Sun, Zhiyu Lin, Kaicheng Yang, Jinglin Xu, Ye Yuan, Hao Li, Hao Sun and Jingmin Xin.
 - `ICLR 2027` [Closing the Curation Loop: Semantic Compression and Learning-Guided Expansion for MLLMs Mid-Training](https://openreview.net/forum?id=7SLjO0NUzB), Junxian Yang, Zhiyu Lin, Xin Wei, **Han Fang**, Kaicheng Yang, Ruizhi Chen, Hongbo Sun, Jinglin Xu, Tianyi Ding, Ye Yuan, Zhongjiang He and Hao Sun.
 - `Neurocomputing 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.

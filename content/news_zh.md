@@ -1,5 +1,6 @@
 # 最新动态
 
+- **2026.12** 参与开发的开源 macOS 桌面智能助手 [Glide](https://github.com/AaronStone1683/Glide) 已发布。
 - **2026.12** 2 篇论文获 ICLR 2027 录用。
 - **2026.12** 1 篇论文获 Neurocomputing 2026 录用。
 - **2026.12** 2 篇论文获 AAAI 2027 录用。
