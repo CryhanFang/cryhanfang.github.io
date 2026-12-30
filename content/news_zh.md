@@ -1,5 +1,6 @@
 # 最新动态
 
+- **2026.12** 基于 ReferFlow 的研究进一步升级，发布自由形式视觉定位技术报告 [ReferAnything](https://arxiv.org/abs/2612.42564)。
 - **2026.12** 参与开发的开源 macOS 桌面智能体 [Glide](https://github.com/AaronStone1683/Glide) 已发布。
 - **2026.12** 2 篇论文获 ICLR 2027 录用。
 - **2026.12** 1 篇论文获 Neurocomputing 2026 录用。

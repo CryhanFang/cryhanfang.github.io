@@ -7,6 +7,15 @@ The image path is relative to this repository.
 -->
 
 :::selected
+venue: Technical Report 2026
+title: ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding
+authors: Yi Pan, Tianyi Gao, Chuyi Wang, Zhengda Zhou, Changwei Lin, Zihan He, Daliang Xu, Weijie Zhu, Xin Wei, Zhiyu Lin, Kaicheng Yang, Hongbo Sun, Xuyang Zhou, Ye Yuan, **Han Fang** and Hao Sun.
+image: assets/images/referanything.png
+paper: https://arxiv.org/abs/2612.42564
+project: https://v-insight-ai.github.io/ReferAnything/
+:::
+
+:::selected
 venue: Open Source
 title: Glide: Open-Source macOS Computer-Use Agent
 authors: A native macOS assistant with live voice interaction, visual computer control, and immediate interruption.
@@ -67,7 +76,7 @@ project: https://github.com/CryhanFang/CLIP2Video
 - `ICLR 2027` [Closing the Curation Loop: Semantic Compression and Learning-Guided Expansion for MLLMs Mid-Training](https://openreview.net/forum?id=7SLjO0NUzB), Junxian Yang, Zhiyu Lin, Xin Wei, **Han Fang**, Kaicheng Yang, Ruizhi Chen, Hongbo Sun, Jinglin Xu, Tianyi Ding, Ye Yuan, Zhongjiang He and Hao Sun.
 - `Neurocomputing 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.
 - `AAAI 2027` AGDiff: Action-Enriched Dual-Granularity Diffusion for Text-to-Motion Generation, Xinghong Mu, Hongbo Sun, Junjie Feng, Peiguang Jing, **Han Fang** and Jinglin Xu.
-- `AAAI 2027` DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering, Wenxuan Zhao, Xin Wei, Zhiyu Lin, Rongkang Wang, Hongbo Sun, **Han Fang**, Jinglin Xu, Ye Yuan, Zhongjiang He and Hao Sun.
+- `AAAI 2027` [DFAR: Demonstration-Free Agentic Reinforcement Learning with Curriculum Reward for Visually-Rich Document Question Answering](https://arxiv.org/abs/2612.31885), Wenxuan Zhao, Xin Wei, Zhiyu Lin, Rongkang Wang, Hongbo Sun, **Han Fang**, Jinglin Xu, Ye Yuan, Zhongjiang He and Hao Sun.
 - `arXiv preprint 2026` [RECAST: Training-Based Recursive Self-Improvement in VideoLLM](https://arxiv.org/abs/2611.40290), Weijie Zhu, Yuzhe Zhang, Siyi Guo, Anzhi Lv, Hanyu Fu, Tianyi Ding, Feiran Liu, Rongpeng Zhu, Xin Wei, Zhiyu Lin, Hongbo Sun, Ye Yuan, **Han Fang*** and Hao Sun*.
 - `arXiv preprint 2026` [VideoTED: Tree-Guided Evidence Distillation for Open-Vocabulary Action Recognition](https://arxiv.org/abs/2611.40371), Weijie Zhu, Hanyu Fu, Yuzhe Zhang, Zhaoyan Pan, Feiran Liu, Xin Wei, Hongbo Sun, Zhiyu Lin, Ye Yuan, Yi Pan, Tianyi Ding, Junxian Yang, Haocong He, **Han Fang*** and Hao Sun*.
 - `arXiv preprint 2026` [MeSD: Multi-Evidence Self-Distillation for VideoLLM](https://arxiv.org/abs/2610.06342), Weijie Zhu, **Han Fang**, Hanyu Fu, Yuzhe Zhang, Xin Wei, Zhaoyan Pan, Feiran Liu, Xunjie Jin, Hongbo Sun, Zhiyu Lin, Tianyi Gao, Tianyi Ding, Ye Yuan, Zhongjiang He, Hao Sun*, Zhiheng Wu*.
