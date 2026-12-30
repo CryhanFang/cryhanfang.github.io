@@ -72,6 +72,7 @@ project: https://github.com/CryhanFang/CLIP2Video
 :::
 
 
+- `Technical Report 2026` [ReferAnything: Free-form Visual Grounding with Latent Reasoning and Parallel Decoding](https://arxiv.org/abs/2612.42564), Yi Pan, Tianyi Gao, Chuyi Wang, Zhengda Zhou, Changwei Lin, Zihan He, Daliang Xu, Weijie Zhu, Xin Wei, Zhiyu Lin, Kaicheng Yang, Hongbo Sun, Xuyang Zhou, Ye Yuan, **Han Fang** and Hao Sun.
 - `ICLR 2027` [ReferFlow: Beyond Final-Target Localization for Complex Referring Expressions](https://openreview.net/forum?id=EEAWDYE7H9), Tianyi Gao, **Han Fang**, Xin Wei, Yaoyao Zhong, Zhaoyan Pan, Weijie Zhu, Hongbo Sun, Zhiyu Lin, Kaicheng Yang, Jinglin Xu, Ye Yuan, Hao Li, Hao Sun and Jingmin Xin.
 - `ICLR 2027` [Closing the Curation Loop: Semantic Compression and Learning-Guided Expansion for MLLMs Mid-Training](https://openreview.net/forum?id=7SLjO0NUzB), Junxian Yang, Zhiyu Lin, Xin Wei, **Han Fang**, Kaicheng Yang, Ruizhi Chen, Hongbo Sun, Jinglin Xu, Tianyi Ding, Ye Yuan, Zhongjiang He and Hao Sun.
 - `Neurocomputing 2026` [SSVP: Synergistic Semantic-Visual Prompting for Industrial Zero-Shot Anomaly Detection](https://arxiv.org/pdf/2601.09147), Chenhao Fu, **Han Fang**, Xiuzheng Zheng, Wenbo Wei, Yonghua Li* and Hao Sun*.
